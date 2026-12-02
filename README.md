@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | [PlotCraft Studio](https://github.com/ADII1205/PlotCraft) | Browser-based residential concept planning, geometry and SVG exports | Prototype |
 | [OSINT Toolkit](https://github.com/ADII1205/OSINT-Toolkit) | Responsible, authorized domain research and public technical records | Toolkit |
-| [Resume Forge](https://github.com/ADII1205/Resume-Forge-) | Resume-building product concept | Planned |
+| [Resume Forge](https://github.com/ADII1205/Resume-Forge-) | Local-first resume editor, live preview and print export | Prototype |
 
 ## 02 / Technology in my projects
 
