@@ -1,48 +1,20 @@
-<div align="center">
+![Adi Bhintade | Workflow tools and visual simulations](assets/portfolio-banner.svg)
 
-# ADI / DIGITAL PRODUCT BUILDER
+# Hey, I’m Adi.
 
-**Building practical software at the intersection of technology, design and everyday problems.**
+I build browser tools that turn a real task into something you can try. I’m especially interested in small-business operations, product design and hands-on learning.
 
-[![Portfolio](https://img.shields.io/badge/GitHub-ADII1205-181717?style=for-the-badge&logo=github)](https://github.com/ADII1205?tab=repositories)
-![Focus](https://img.shields.io/badge/Focus-Product_Engineering-14B8A6?style=for-the-badge)
+### Start here
 
-</div>
+| Project | What you can try |
+| :--- | :--- |
+| **[PlotCraft](https://github.com/ADII1205/PlotCraft)** | Start with a plot size, compare schematic layouts, then export a drawing or room schedule. |
+| **[Resume Forge](https://github.com/ADII1205/Resume-Forge-)** | Edit a résumé with live preview and prepare a printable copy without creating an account. |
 
-## 01 / Selected work
+### What I care about
 
-| Project | What it explores | Status |
-| --- | --- | --- |
-| [PlotCraft Studio](https://github.com/ADII1205/PlotCraft) | Browser-based residential concept planning, geometry and SVG exports | Prototype |
-| [OSINT Toolkit](https://github.com/ADII1205/OSINT-Toolkit) | Responsible, authorized domain research and public technical records | Toolkit |
-| [Resume Forge](https://github.com/ADII1205/Resume-Forge-) | Local-first resume editor, live preview and print export | Prototype |
+- **A useful first minute.** Start with a sample you can change, not a blank screen.
+- **Visible assumptions.** If a tool makes an estimate or recommendation, show how it got there.
+- **A clean handoff.** Document how to run it and what it can’t do.
 
-## 02 / Technology in my projects
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-
-## 03 / Engineering principles
-
-- Solve a real problem before adding complexity.
-- Prefer clear interfaces, reproducible setup and useful documentation.
-- Treat privacy and responsible data handling as product requirements.
-- Distinguish working prototypes from future ideas.
-
-## 04 / Currently exploring
-
-AI-assisted product development, SaaS workflows, automation and better user experiences.
-
----
-
-<div align="center">
-
-**Build thoughtfully. Learn continuously. Ship useful things.**
-
-[Explore repositories](https://github.com/ADII1205?tab=repositories)
-
-</div>
+[All repositories](https://github.com/ADII1205?tab=repositories)
