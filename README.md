@@ -24,9 +24,9 @@ Model how ads, shipping, and returns change what a seller actually keeps. Compar
 Start with a plot size, compare early floor-plan layouts, and export a drawing or room schedule.  
 [Live demo ↗](https://plotcraft-rho.vercel.app/) · [Source](https://github.com/ADII1205/PlotCraft)
 
-### 🧪 ChromatoLab
-Develop a virtual chromatography plate, measure an Rf value, and record it in a lab notebook.  
-[Live demo ↗](https://chromatolab-tan.vercel.app/) · [Source](https://github.com/ADII1205/ChromatoLab)
+### 🧪 ChromatoLab Studio
+A B.Pharm virtual lab: heat, cool and stir model materials, then practice across 40 topics with 1,000 synthetic cases.
+[Open Studio ↗](https://chromatolab-studio.vercel.app/) · [Source](https://github.com/ADII1205/ChromatoLab/tree/main/studio) · [Original TLC bench](https://chromatolab-tan.vercel.app/)
 
 ### More experiments
 
