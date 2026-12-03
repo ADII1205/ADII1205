@@ -1,25 +1,46 @@
-![Adi Bhintade | Workflow tools and visual simulations](assets/portfolio-banner.svg)
+![Hi, I’m Adi. Build notes from Baramati.](assets/build-notes.svg)
 
-# Hey, I’m Adi.
+### `B.Pharm student · Builds for the browser`
 
-I build browser tools that turn a real task into something you can try. I’m especially interested in small-business operations, product design and hands-on learning.
+> A missed delivery, a returned order, a chromatography practical. Those are the kinds of things that make me want to build a tool.
 
-### Start here
+## 👋 About me
 
-| Project | What you can try |
-| :--- | :--- |
-| **[RouteDesk](https://github.com/ADII1205/RouteDesk)** | Dispatch 30 sample parcels, work through a failed stop, and see what the retry costs. [Try the live demo](https://adii1205.github.io/RouteDesk/) |
-| **[PlotCraft](https://github.com/ADII1205/PlotCraft)** | Start with a plot size, compare schematic layouts, then export a drawing or room schedule. |
-| **[ChromatoLab](https://github.com/ADII1205/ChromatoLab)** | Develop a virtual TLC plate, measure Rf, and save observations in a lab notebook. [Try the live demo](https://adii1205.github.io/ChromatoLab/) |
-| **[RTO Lab](https://github.com/ADII1205/RTO-Lab)** | Model COD returns and find where an order stops being profitable. |
-| **[Fort Atlas](https://github.com/ADII1205/Fort-Atlas)** | Search Maharashtra forts in English or Marathi, compare sites, and export mapped locations. |
-| **[Shorts Lab](https://github.com/ADII1205/Shorts-Lab)** | Import a YouTube Studio CSV and compare subscriber conversion, not just views. |
-| **[Resume Forge](https://github.com/ADII1205/Resume-Forge-)** | Edit a résumé with live preview and prepare a printable copy without creating an account. |
+- I’m from Baramati, Maharashtra. Working in courier operations made me curious about the software behind a delivery.
+- I’m studying pharmacy. I like turning what I’m learning into something people can try, like a virtual lab bench.
+- Away from the screen, I’m usually on a fort trail, tending plants, or playing flute.
 
-### What I care about
+## 🚀 Things I’ve built
 
-- **A useful first minute.** Start with a sample you can change, not a blank screen.
-- **Visible assumptions.** If a tool makes an estimate or recommendation, show how it got there.
-- **A clean handoff.** Document how to run it and what it can’t do.
+### 📦 RouteDesk
+Run a depot with three riders and 30 sample parcels. Assign routes, record a failed stop, and see what the retry costs.  
+[Live demo ↗](https://routedesk-lac.vercel.app/) · [Source](https://github.com/ADII1205/RouteDesk)
 
-[All repositories](https://github.com/ADII1205?tab=repositories)
+### 🏡 PlotCraft
+Start with a plot size, compare early floor-plan layouts, and export a drawing or room schedule.  
+[Live demo ↗](https://plotcraft-rho.vercel.app/) · [Source](https://github.com/ADII1205/PlotCraft)
+
+### 🧪 ChromatoLab
+Develop a virtual chromatography plate, measure an Rf value, and record it in a lab notebook.  
+[Live demo ↗](https://chromatolab-tan.vercel.app/) · [Source](https://github.com/ADII1205/ChromatoLab)
+
+### More experiments
+
+| Project | What you can do | Links |
+| :--- | :--- | :--- |
+| **RTO Lab** | Change your COD return rate and see when orders stop making money. | [Live demo ↗](https://rto-lab.vercel.app/) · [Source](https://github.com/ADII1205/RTO-Lab) |
+| **Fort Atlas** | Explore Maharashtra forts in English or Marathi and compare their locations. | [Live demo ↗](https://fort-atlas.vercel.app/) · [Source](https://github.com/ADII1205/Fort-Atlas) |
+| **Shorts Lab** | Import a YouTube Studio CSV and compare subscriber conversion by format. | [Live demo ↗](https://shorts-lab-theta.vercel.app/) · [Source](https://github.com/ADII1205/Shorts-Lab) |
+| **Resume Forge** | Edit a résumé locally, preview it live, and print it to PDF. | [Live demo ↗](https://resume-forge-beryl-rho.vercel.app/) · [Source](https://github.com/ADII1205/Resume-Forge-) |
+
+## 🛠️ Tools I use
+
+**Web:** JavaScript · HTML · CSS · SVG  
+**Testing and tooling:** Node.js · Python · GitHub Actions  
+**Hosting:** Vercel · GitHub Pages
+
+## 🗺️ A small dispatch replay
+
+[![A schematic courier route from depot to delivered](assets/dispatch-replay.svg)](https://routedesk-lac.vercel.app/)
+
+[Browse my repositories](https://github.com/ADII1205?tab=repositories)
