@@ -12,6 +12,10 @@
 
 ## 🚀 Things I’ve built
 
+### Command-line tools
+- **Python:** [ChromatoLab Analyzer](https://github.com/ADII1205/ChromatoLab-Analyzer) reads a virtual lab CSV and estimates apparent EC₅₀.
+- **Go:** [ParcelLedger](https://github.com/ADII1205/ParcelLedger) reconciles courier cash-on-delivery statements without uploading them.
+
 ### 📦 RouteDesk Ops
 Import shipments, assign deliveries, manage exceptions, and reconcile COD. Try synthetic data or sign into an approved private workspace.
 [Open the pilot ↗](https://routedesk-ops.vercel.app/) · [Ops source](https://github.com/ADII1205/RouteDesk/tree/routedesk-ops) · [Original simulator](https://routedesk-lac.vercel.app/)
@@ -40,7 +44,7 @@ Run virtual concentration–response experiments, replay instrument traces, and 
 ## 🛠️ Tools I use
 
 **Web:** JavaScript · HTML · CSS · SVG  
-**Testing and tooling:** Node.js · Python · GitHub Actions  
+**Tools and data:** Python · Go · Node.js · GitHub Actions  
 **Hosting:** Vercel · GitHub Pages
 
 ## 🗺️ A small dispatch replay
