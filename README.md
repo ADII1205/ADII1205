@@ -12,9 +12,9 @@
 
 ## 🚀 Things I’ve built
 
-### 📦 RouteDesk
-Run a depot with three riders and 30 sample parcels. Assign routes, record a failed stop, and see what the retry costs.  
-[Live demo ↗](https://routedesk-lac.vercel.app/) · [Source](https://github.com/ADII1205/RouteDesk)
+### 📦 RouteDesk Ops
+Import shipments, assign deliveries, manage exceptions, and reconcile COD. Try synthetic data or sign into an approved private workspace.
+[Open the pilot ↗](https://routedesk-ops.vercel.app/) · [Ops source](https://github.com/ADII1205/RouteDesk/tree/routedesk-ops) · [Original simulator](https://routedesk-lac.vercel.app/)
 
 ### 🏡 PlotCraft
 Start with a plot size, compare early floor-plan layouts, and export a drawing or room schedule.  
@@ -41,6 +41,6 @@ Develop a virtual chromatography plate, measure an Rf value, and record it in a 
 
 ## 🗺️ A small dispatch replay
 
-[![A schematic courier route from depot to delivered](assets/dispatch-replay.svg)](https://routedesk-lac.vercel.app/)
+[![A schematic courier route from depot to delivered](assets/dispatch-replay.svg)](https://routedesk-ops.vercel.app/)
 
 [Browse my repositories](https://github.com/ADII1205?tab=repositories)
