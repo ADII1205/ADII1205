@@ -16,6 +16,10 @@
 Import shipments, assign deliveries, manage exceptions, and reconcile COD. Try synthetic data or sign into an approved private workspace.
 [Open the pilot ↗](https://routedesk-ops.vercel.app/) · [Ops source](https://github.com/ADII1205/RouteDesk/tree/routedesk-ops) · [Original simulator](https://routedesk-lac.vercel.app/)
 
+### 📊 COD Profit Lab
+Model how ads, shipping, and returns change what a seller actually keeps. Compare scenarios, find the break-even price, and export a CSV.
+[Open the workspace ↗](https://cod-profit-lab.vercel.app/) · [Source and tests](https://github.com/ADII1205/RTO-Lab/tree/cod-profit-lab/cod-profit-lab)
+
 ### 🏡 PlotCraft
 Start with a plot size, compare early floor-plan layouts, and export a drawing or room schedule.  
 [Live demo ↗](https://plotcraft-rho.vercel.app/) · [Source](https://github.com/ADII1205/PlotCraft)
