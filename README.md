@@ -25,7 +25,6 @@ Import shipments from CSV, assign deliveries, and track exceptions and cash on d
 
 | Project | What you can do | Links |
 | :--- | :--- | :--- |
-| **Footprint Check** | Review profiles you own, track privacy cleanup, and export a local checklist. | [Live demo ↗](https://footprint-check.vercel.app/) · [Source](https://github.com/ADII1205/Footprint-Check) |
 | **COD Profit Lab** | Compare ad costs, shipping, and returns to find your break-even price. | [Live demo ↗](https://cod-profit-lab.vercel.app/) · [Source](https://github.com/ADII1205/RTO-Lab/tree/cod-profit-lab/cod-profit-lab) |
 | **PlotCraft** | Compare early floor plans for a plot and export drawings or a room schedule. | [Live demo ↗](https://plotcraft-rho.vercel.app/) · [Source](https://github.com/ADII1205/PlotCraft) |
 | **Chemistry Studio** | Practice with a virtual bench and save observations in a lab notebook. | [Live demo ↗](https://chromatolab-studio.vercel.app/) · [Source](https://github.com/ADII1205/ChromatoLab/tree/main/studio) |
