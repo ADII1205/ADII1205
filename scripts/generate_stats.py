@@ -210,7 +210,8 @@ def fetch_all() -> dict:
     print(f"  active days since 2022: {active_days}", file=sys.stderr)
     best_day = max((count for _, count in days), default=0)
     total_lang_bytes = sum(languages.values()) or 1
-    top_langs = sorted(languages.items(), key=lambda kv: kv[1], reverse=True)[:5]
+    top_langs = sorted(languages.items(), key=lambda kv: kv[1], reverse=True)
+    print(f"  detected languages ({len(top_langs)}): {dict(top_langs)}", file=sys.stderr)
 
     return {
         "user": user,
@@ -332,6 +333,7 @@ def stats_card(data: dict) -> str:
 def langs_card(data: dict) -> str:
     langs = data["languages"]
     total = data["total_lang_bytes"]
+    height = 300 + max(0, len(langs) - 5) * 34
     rows = []
     for idx, (name, size) in enumerate(langs):
         pct = size / total * 100
@@ -349,21 +351,21 @@ def langs_card(data: dict) -> str:
 
     mb = total / 1_000_000
     size_label = f"{mb:.1f} MB" if mb >= 1 else f"{total / 1000:.0f} KB"
-    body = f"""  <ellipse cx="80" cy="300" rx="150" ry="90" fill="{MINT}" opacity=".10" filter="url(#soft)" class="float"/>
+    body = f"""  <ellipse cx="80" cy="{height}" rx="150" ry="90" fill="{MINT}" opacity=".10" filter="url(#soft)" class="float"/>
   <g>
     <circle cx="32" cy="35" r="4" fill="{VIOLET}" class="pulse"/>
     <text x="46" y="39" fill="{MUTED}" font-size="10.5" letter-spacing="2.2" class="mono">MOST USED LANGUAGES</text>
     <text x="528" y="39" fill="{FAINT}" font-size="9.5" letter-spacing="1.1" text-anchor="end" class="mono">{len(data['repos'])} REPOS · {size_label}</text>
     <rect x="28" y="54" width="504" height="1" fill="url(#line)"/>
 {chr(10).join(rows)}
-    <rect x="28" y="264" width="504" height="1" fill="{BORDER}" opacity=".35"/>
-    <text x="30" y="284" fill="{FAINT}" font-size="9.5" letter-spacing="1.1" class="mono">BY BYTES ACROSS PUBLIC REPOS</text>
-    <text x="530" y="284" fill="{FAINT}" font-size="9.5" letter-spacing="1.1" text-anchor="end" class="mono">LIVE</text>
-    <rect x="28" y="292" width="504" height="2" rx="1" fill="url(#sweepGrad)" opacity=".5"/>
+    <rect x="28" y="{height - 36}" width="504" height="1" fill="{BORDER}" opacity=".35"/>
+    <text x="30" y="{height - 16}" fill="{FAINT}" font-size="9.5" letter-spacing="1.1" class="mono">BY BYTES ACROSS PUBLIC REPOS</text>
+    <text x="530" y="{height - 16}" fill="{FAINT}" font-size="9.5" letter-spacing="1.1" text-anchor="end" class="mono">LIVE</text>
+    <rect x="28" y="{height - 8}" width="504" height="2" rx="1" fill="url(#sweepGrad)" opacity=".5"/>
   </g>"""
     return shell(
         560,
-        300,
+        height,
         "Most used languages",
         f"Language breakdown by bytes for {LOGIN}",
         body,
