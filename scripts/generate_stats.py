@@ -17,7 +17,7 @@ import os
 import sys
 import urllib.error
 import urllib.request
-from datetime import date
+from datetime import date, datetime, timezone
 from xml.sax.saxutils import escape
 
 LOGIN = os.environ.get("GH_LOGIN", "ADII1205")
@@ -173,7 +173,41 @@ def fetch_all() -> dict:
         current += 1
         i -= 1
 
-    active_days = sum(1 for _, count in days if count > 0)
+    # Count distinct contribution dates since 2022, independent of the
+    # rolling 12-month calendar used for streak metrics.
+    history_query = """
+    query($login: String!, $from: DateTime!, $to: DateTime!) {
+      user(login: $login) {
+        contributionsCollection(from: $from, to: $to) {
+          contributionCalendar {
+            weeks { contributionDays { date contributionCount } }
+          }
+        }
+      }
+    }
+    """
+    now = datetime.now(timezone.utc)
+    created = datetime.fromisoformat(user["created_at"].replace("Z", "+00:00"))
+    start = max(datetime(2022, 1, 1, tzinfo=timezone.utc), created)
+    active_dates = set()
+    for year in range(start.year, now.year + 1):
+        from_dt = max(start, datetime(year, 1, 1, tzinfo=timezone.utc))
+        to_dt = min(now, datetime(year, 12, 31, 23, 59, 59, tzinfo=timezone.utc))
+        if from_dt > to_dt:
+            continue
+        history = graphql(history_query, {
+            "login": LOGIN,
+            "from": from_dt.isoformat(),
+            "to": to_dt.isoformat(),
+        })["user"]["contributionsCollection"]["contributionCalendar"]
+        for week in history["weeks"]:
+            for day in week["contributionDays"]:
+                contribution_date = date.fromisoformat(day["date"])
+                if (from_dt.date() <= contribution_date <= to_dt.date()
+                        and day["contributionCount"] > 0):
+                    active_dates.add(contribution_date)
+    active_days = len(active_dates)
+    print(f"  active days since 2022: {active_days}", file=sys.stderr)
     best_day = max((count for _, count in days), default=0)
     total_lang_bytes = sum(languages.values()) or 1
     top_langs = sorted(languages.items(), key=lambda kv: kv[1], reverse=True)[:5]
@@ -255,7 +289,7 @@ def stats_card(data: dict) -> str:
         ("PUBLIC REPOS", str(u.get("public_repos", 0)), VIOLET),
         ("TOTAL STARS", fmt(data["stars"]), MINT),
         ("LANGUAGES", str(data.get("language_count", 0)), VIOLET),
-        ("ACTIVE DAYS · 12 MO", fmt(data["active_days"]), MINT),
+        ("ACTIVE DAYS · SINCE 2022", str(data["active_days"]), MINT),
     ]
 
     cells = []
