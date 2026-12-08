@@ -254,7 +254,7 @@ def stats_card(data: dict) -> str:
     metrics = [
         ("PUBLIC REPOS", str(u.get("public_repos", 0)), VIOLET),
         ("TOTAL STARS", fmt(data["stars"]), MINT),
-        ("CONTRIBUTIONS · 12 MO", fmt(data["total_contributions"]), VIOLET),
+        ("LANGUAGES", str(data.get("language_count", 0)), VIOLET),
         ("ACTIVE DAYS · 12 MO", fmt(data["active_days"]), MINT),
     ]
 
@@ -345,28 +345,28 @@ def streak_card(data: dict) -> str:
     ]
     cells = []
     for idx, (label, value, color) in enumerate(metrics):
-        x = 34 + idx * 292
+        x = 30 + idx * 238
         cells.append(
-            f'    <text x="{x}" y="118" fill="{color}" font-size="50" font-weight="800" '
+            f'    <text x="{x}" y="122" fill="{color}" font-size="48" font-weight="800" '
             f'letter-spacing="-1" style="font-variant-numeric: tabular-nums">{value}</text>\n'
-            f'    <text x="{x + 1}" y="143" fill="{MUTED}" font-size="11" letter-spacing="1.5" class="mono">{label}</text>'
+            f'    <text x="{x + 1}" y="148" fill="{MUTED}" font-size="14.5" letter-spacing="1.2" class="mono">{label}</text>'
         )
 
     body = f"""  <ellipse cx="120" cy="10" rx="180" ry="80" fill="{MINT}" opacity=".10" filter="url(#soft)" class="float"/>
   <g>
-    <circle cx="32" cy="35" r="4" fill="{MINT}" class="pulse"/>
-    <text x="46" y="39" fill="{MUTED}" font-size="10.5" letter-spacing="2.2" class="mono">CONTRIBUTION STREAK</text>
-    <text x="1168" y="39" fill="{FAINT}" font-size="9.5" letter-spacing="1.2" text-anchor="end" class="mono">LAST 12 MONTHS · {date.today().isoformat()}</text>
-    <rect x="28" y="54" width="1144" height="1" fill="url(#line)"/>
-    <rect x="312" y="80" width="1" height="76" fill="{BORDER}" opacity=".55"/>
-    <rect x="604" y="80" width="1" height="76" fill="{BORDER}" opacity=".55"/>
-    <rect x="896" y="80" width="1" height="76" fill="{BORDER}" opacity=".55"/>
+    <circle cx="30" cy="36" r="4" fill="{MINT}" class="pulse"/>
+    <text x="44" y="40" fill="{MUTED}" font-size="11.5" letter-spacing="2" class="mono">CONTRIBUTION STREAK</text>
+    <text x="968" y="40" fill="{FAINT}" font-size="10.5" letter-spacing="1.2" text-anchor="end" class="mono">LAST 12 MONTHS &#183; {date.today().isoformat()}</text>
+    <rect x="30" y="56" width="940" height="1" fill="url(#line)"/>
+    <rect x="258" y="82" width="1" height="78" fill="{BORDER}" opacity=".55"/>
+    <rect x="496" y="82" width="1" height="78" fill="{BORDER}" opacity=".55"/>
+    <rect x="734" y="82" width="1" height="78" fill="{BORDER}" opacity=".55"/>
 {chr(10).join(cells)}
-    <rect x="28" y="162" width="1144" height="2" rx="1" fill="url(#sweepGrad)" opacity=".45"/>
+    <rect x="30" y="182" width="940" height="2" rx="1" fill="url(#sweepGrad)" opacity=".45"/>
   </g>"""
     return shell(
-        1200,
-        180,
+        1000,
+        200,
         "Contribution streak",
         f"Current and longest contribution streaks for {LOGIN}",
         body,

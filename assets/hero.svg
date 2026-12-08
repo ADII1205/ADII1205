@@ -1,6 +1,6 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="heroTitle heroDesc">
-  <title id="heroTitle">Adhiraj Bhintade - B.Pharm student and builder from Baramati</title>
-  <desc id="heroDesc">Animated banner: night-purple gradient, drifting aurora glows, twinkling stars, a terminal window typing projects, and a scrolling tech ticker.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Adhiraj - explorer of ecommerce, technology and AI</title>
+  <desc id="heroDesc">Animated banner: night-purple gradient, drifting aurora glows, twinkling stars, a terminal window listing an AI tool stack, and a scrolling tech ticker.</desc>
 
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -118,46 +118,44 @@
 
   <!-- status chip -->
   <g>
-    <rect x="64" y="62" width="330" height="30" rx="15" fill="#1b1730" stroke="#3a3260"/>
+    <rect x="64" y="62" width="342" height="30" rx="15" fill="#1b1730" stroke="#3a3260"/>
     <circle cx="82" cy="77" r="4" fill="#7fe5b5" class="pulse"/>
-    <text x="96" y="81" fill="#9a93b8" font-size="10.5" letter-spacing="2" class="mono">B.PHARM STUDENT  /  BARAMATI, IN</text>
+    <text x="96" y="81" fill="#9a93b8" font-size="12" letter-spacing="1.5" class="mono">EXPLORER  /  ECOMMERCE  /  AI</text>
   </g>
 
   <!-- name -->
-  <text x="62" y="156" fill="url(#nameGrad)" font-size="58" font-weight="800" letter-spacing="-1">Adhiraj Bhintade</text>
+  <text x="60" y="162" fill="url(#nameGrad)" font-size="78" font-weight="800" letter-spacing="-2">Adhiraj</text>
+  <text x="372" y="158" fill="#6c6488" font-size="15" letter-spacing="1.2" class="mono">@ADII1205</text>
 
   <!-- rotating role line -->
-  <text x="64" y="205" fill="#f5f2ff" font-size="21" font-weight="600">I build</text>
+  <text x="64" y="214" fill="#f5f2ff" font-size="25" font-weight="600">I explore</text>
 
-  <g font-size="21" font-weight="700" fill="#7fe5b5">
-    <text x="140" y="205" class="w" style="animation-delay:0s">virtual labs</text>
-    <text x="140" y="205" class="w" style="animation-delay:3s">dispatch tools</text>
-    <text x="140" y="205" class="w" style="animation-delay:6s">profit models</text>
-    <text x="140" y="205" class="w" style="animation-delay:9s">fort maps</text>
+  <g font-size="25" font-weight="700" fill="#7fe5b5">
+    <text x="192" y="214" class="w" style="animation-delay:0s">ecommerce</text>
+    <text x="192" y="214" class="w" style="animation-delay:3s">ai tools</text>
+    <text x="192" y="214" class="w" style="animation-delay:6s">browser tech</text>
+    <text x="192" y="214" class="w" style="animation-delay:9s">new ideas</text>
   </g>
 
-  <text x="64" y="240" fill="#9a93b8" font-size="14.5">B.Pharm student in Baramati, Maharashtra.</text>
-  <text x="64" y="264" fill="#9a93b8" font-size="14.5">Turning practicals, parcels and small-business math into software.</text>
+  <text x="64" y="248" fill="#9a93b8" font-size="17">Ecommerce explorer &amp; tech tinkerer.</text>
+  <text x="64" y="274" fill="#9a93b8" font-size="17">Building small tools, testing AI, shipping in public.</text>
 
   <!-- divider -->
-  <rect x="64" y="288" width="540" height="1.4" fill="url(#accentLine)"/>
+  <rect x="64" y="294" width="540" height="1.4" fill="url(#accentLine)"/>
 
   <!-- stack pills -->
-  <g class="mono" font-size="10" letter-spacing="1.4">
-    <rect x="64" y="306" width="78" height="24" rx="12" fill="#17142a" stroke="#332b52"/>
-    <text x="103" y="322" fill="#b39aff" text-anchor="middle">PYTHON</text>
+  <g class="mono" font-size="11.5" letter-spacing="1.2">
+    <rect x="64" y="310" width="92" height="26" rx="13" fill="#17142a" stroke="#332b52"/>
+    <text x="110" y="327" fill="#b39aff" text-anchor="middle">ECOMMERCE</text>
 
-    <rect x="150" y="306" width="52" height="24" rx="12" fill="#17142a" stroke="#332b52"/>
-    <text x="176" y="322" fill="#7fe5b5" text-anchor="middle">GO</text>
+    <rect x="164" y="310" width="84" height="26" rx="13" fill="#17142a" stroke="#332b52"/>
+    <text x="206" y="327" fill="#7fe5b5" text-anchor="middle">AI TOOLS</text>
 
-    <rect x="210" y="306" width="104" height="24" rx="12" fill="#17142a" stroke="#332b52"/>
-    <text x="262" y="322" fill="#b39aff" text-anchor="middle">JAVASCRIPT</text>
+    <rect x="256" y="310" width="112" height="26" rx="13" fill="#17142a" stroke="#332b52"/>
+    <text x="312" y="327" fill="#b39aff" text-anchor="middle">OPEN SOURCE</text>
 
-    <rect x="322" y="306" width="72" height="24" rx="12" fill="#17142a" stroke="#332b52"/>
-    <text x="358" y="322" fill="#7fe5b5" text-anchor="middle">VERCEL</text>
-
-    <rect x="402" y="306" width="76" height="24" rx="12" fill="#17142a" stroke="#332b52"/>
-    <text x="440" y="322" fill="#b39aff" text-anchor="middle">GIT OPS</text>
+    <rect x="376" y="310" width="76" height="26" rx="13" fill="#17142a" stroke="#332b52"/>
+    <text x="414" y="327" fill="#7fe5b5" text-anchor="middle">VERCEL</text>
   </g>
 
   <!-- ================= terminal card ================= -->
@@ -169,21 +167,21 @@
     <circle cx="712" cy="93" r="4.5" fill="#ff5f57"/>
     <circle cx="728" cy="93" r="4.5" fill="#febc2e"/>
     <circle cx="744" cy="93" r="4.5" fill="#28c840"/>
-    <text x="766" y="97" fill="#8f86ad" font-size="10.5" class="mono">adi@baramati: ~/projects</text>
+    <text x="766" y="97" fill="#8f86ad" font-size="11" class="mono">adhiraj@explorer: ~</text>
     <circle cx="1108" cy="93" r="4" fill="#7fe5b5" class="pulse"/>
 
     <!-- terminal lines -->
-    <g class="mono" font-size="13">
-      <text x="714" y="143" class="ln" style="animation-delay:.30s"><tspan fill="#7fe5b5">$</tspan><tspan fill="#f5f2ff"> whoami</tspan></text>
-      <text x="714" y="166" fill="#9a93b8" class="ln" style="animation-delay:.55s">adhiraj &#183; b.pharm student &amp; builder</text>
+    <g class="mono" font-size="18">
+      <text x="714" y="145" class="ln" style="animation-delay:.15s"><tspan fill="#7fe5b5">$</tspan><tspan fill="#f5f2ff"> whoami</tspan></text>
+      <text x="714" y="170" fill="#9a93b8" class="ln" style="animation-delay:.30s">adhiraj &#183; explorer &amp; builder</text>
 
-      <text x="714" y="195" class="ln" style="animation-delay:.85s"><tspan fill="#7fe5b5">$</tspan><tspan fill="#f5f2ff"> ls ~/projects</tspan></text>
-      <text x="714" y="218" fill="#b39aff" class="ln" style="animation-delay:1.10s">chromatolab/   routedesk/   parcelledger/</text>
-      <text x="714" y="241" fill="#b39aff" class="ln" style="animation-delay:1.35s">fort-atlas/    shorts-lab/  rto-lab/</text>
+      <text x="714" y="199" class="ln" style="animation-delay:.45s"><tspan fill="#7fe5b5">$</tspan><tspan fill="#f5f2ff"> cat ai-stack.txt</tspan></text>
+      <text x="714" y="224" fill="#b39aff" class="ln" style="animation-delay:.60s">opencode  zcode  gpt-astra</text>
+      <text x="714" y="249" fill="#b39aff" class="ln" style="animation-delay:.75s">claude  antigravity  deepseek</text>
 
-      <text x="714" y="270" class="ln" style="animation-delay:1.65s"><tspan fill="#7fe5b5">$</tspan><tspan fill="#f5f2ff"> cat mission.txt</tspan></text>
-      <text x="714" y="293" fill="#f5f2ff" class="ln" style="animation-delay:1.90s">make hard things legible.</text>
-      <rect x="918" y="281" width="8" height="15" rx="1" fill="#7fe5b5" class="caret"/>
+      <text x="714" y="278" class="ln" style="animation-delay:.90s"><tspan fill="#7fe5b5">$</tspan><tspan fill="#f5f2ff"> cat now.txt</tspan></text>
+      <text x="714" y="303" fill="#f5f2ff" class="ln" style="animation-delay:1.05s">ecommerce tools &#183; ai experiments</text>
+      <rect x="1052" y="289" width="9" height="17" rx="1" fill="#7fe5b5" class="caret"/>
     </g>
   </g>
 
@@ -191,11 +189,8 @@
   <rect x="0" y="386" width="1200" height="44" fill="#0a0814" opacity="0.92"/>
   <rect x="0" y="386" width="1200" height="1" fill="#3a3260" opacity="0.7"/>
 
-  <g class="mono" font-size="10.5" letter-spacing="2.6" fill="#7d7498">
-    <text x="0" y="413">
-      PHARMACY &#183; COURIER OPS &#183; BROWSER TOOLS &#183; OPEN SOURCE &#183; CHARTS THAT TELL THE TRUTH &#183; BUILD SMALL &#183; SHIP OFTEN &#183; PHARMACY &#183; COURIER OPS &#183; BROWSER TOOLS &#183; OPEN SOURCE &#183; CHARTS THAT TELL THE TRUTH &#183; BUILD SMALL &#183; SHIP OFTEN &#183;
-      <animateTransform attributeName="transform" type="translate" values="1200 0; -2100 0" dur="52s" repeatCount="indefinite"/>
-    </text>
+  <g class="mono" font-size="12.5" letter-spacing="2.4" fill="#7d7498">
+    <text x="24" y="414">ECOMMERCE &#183; AI TOOLS &#183; BROWSER TECH &#183; OPEN SOURCE &#183; BUILD SMALL &#183; SHIP OFTEN &#183; STAY CURIOUS</text>
   </g>
 
   <!-- moving shimmer over ticker -->

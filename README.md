@@ -1,48 +1,36 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Adhiraj Bhintade — B.Pharm student in Baramati. I build virtual labs, dispatch tools, profit models and fort maps." />
+  <img src="assets/hero.svg" width="100%" alt="Adhiraj — explorer of ecommerce, technology and AI" />
 </div>
 
 <div align="center">
   <a href="https://github.com/ADII1205?tab=repositories">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=7FE5B5&center=true&vCenter=true&width=780&lines=B.Pharm+student+at+heart%2C+builder+by+habit.;Shipping+virtual+labs+for+pharmacy+practicals.;Making+courier+operations+legible.;Turning+small-business+math+into+tools.;Build+small.+Ship+often.+Make+it+legible." alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=7FE5B5&center=true&vCenter=true&width=780&lines=Ecommerce+explorer.+Tech+tinkerer.+Endlessly+curious.;Building+tools+for+COD%2C+dispatch+and+visual+planning.;Testing+every+AI+tool+that+ships.;Turning+messy+workflows+into+small+browser+tools.;Stay+curious.+Build+small.+Ship+often." alt="Typing intro" />
   </a>
 </div>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ADII1205&label=PROFILE+VIEWS&style=flat-square&color=7f5af0" alt="Profile views" />
   <img src="https://img.shields.io/badge/BASED_IN-BARAMATI%2C+IN-7fe5b5?style=flat-square" alt="Based in Baramati, India" />
-  <img src="https://img.shields.io/badge/BUILDING-IN_PUBLIC-b39aff?style=flat-square" alt="Building in public" />
-  <img src="https://img.shields.io/badge/OPEN_TO-COLLABORATION-7fe5b5?style=flat-square" alt="Open to collaboration" />
+  <img src="https://img.shields.io/badge/EXPLORING-ECOMMERCE-b39aff?style=flat-square" alt="Exploring ecommerce" />
+  <img src="https://img.shields.io/badge/TESTING-AI_TOOLS-7fe5b5?style=flat-square" alt="Testing AI tools" />
 </p>
 
 <p align="center">
-  <i>I turn coursework and small-business problems into browser tools you can actually use.</i>
+  <i>I turn messy workflows and curious ideas into small tools you can actually use.</i>
 </p>
 
 ## ⚡ Quick scan
 
-- 🎓 **B.Pharm student** in Baramati, Maharashtra — still in the lab, still shipping.
-- 🧪 Building **ChromatoLab**, a virtual pharmacy lab with six interactive practicals.
-- 🚚 Shipping **RouteDesk**, a courier dispatch workspace for COD-heavy operations.
-- 🗺️ Mapping Maharashtra's forts in **English and Marathi** with Fort Atlas.
-- 🧠 Usually somewhere between a CSV, a chart, and a half-finished idea.
+- 🛒 **Ecommerce explorer** — COD, returns, dispatch, margins and break-even math.
+- 🤖 **AI tinkerer** — agentic coding, model-hopping, and stress-testing whatever ships next.
+- 🧰 **Toolsmith** — browser-first apps that make complicated operations legible.
+- 🗺️ **Visual thinker** — maps, floor plans, dashboards and data you can read at a glance.
+- 🌱 **Learning in public** — one repo and one experiment at a time.
 
 ## 🚀 Start here
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### 🧪 ChromatoLab
-**A virtual pharmacy lab you can run in a browser.**
-
-Six interactive practicals — titration, TLC, colorimetry — plus a pharmacology simulator where you record a concentration–response curve, compare apparent EC50, and export the results.
-
-<sub>`JavaScript` · `simulation` · `education`</sub>
-
-[**Open the lab →**](https://chromatolab-pharm.vercel.app/) · [Practicals](https://chromatolab-pharm.vercel.app/experiments.html) · [Source](https://github.com/ADII1205/ChromatoLab/tree/main/pharmacology)
-
-</td>
 <td width="50%" valign="top">
 
 ### 🚚 RouteDesk Ops
@@ -55,17 +43,40 @@ Import shipments from CSV, assign deliveries, track exceptions and cash on deliv
 [**Try RouteDesk →**](https://routedesk-ops.vercel.app/) · [Original simulator](https://routedesk-lac.vercel.app/) · [Source](https://github.com/ADII1205/RouteDesk/tree/routedesk-ops)
 
 </td>
+<td width="50%" valign="top">
+
+### 💸 COD Profit Lab
+**Know your break-even before the ads run.**
+
+Compare ad costs, shipping and return rates to find the price where an order actually makes money — then stress-test it across return scenarios.
+
+<sub>`JavaScript` · `ecommerce` · `unit economics`</sub>
+
+[**Try COD Profit Lab →**](https://cod-profit-lab.vercel.app/) · [RTO Lab](https://rto-lab.vercel.app/) · [Source](https://github.com/ADII1205/RTO-Lab/tree/cod-profit-lab/cod-profit-lab)
+
+</td>
 </tr>
 </table>
 
-## 📊 The numbers
+## 🤖 The AI stack
 
 <p align="center">
-  <img src="assets/card-stats.svg" width="49%" alt="GitHub snapshot: repositories, stars, contributions and active days" />
-  <img src="assets/card-langs.svg" width="49%" alt="Most used languages by bytes" />
-  <br />
-  <img src="assets/card-streak.svg" width="100%" alt="Current streak, longest streak, contributions and busiest day" />
+  <sub>Tools I reach for, depending on the shape of the problem.</sub>
 </p>
+
+| Tool | How it shows up in my workflow |
+| :--- | :--- |
+| **OpenCode** | My main agentic coding loop — planning, edits, and terminal work. |
+| **ZCode** | Fast prototyping and exploring unfamiliar codebases. |
+| **GPT Astra** | Long-context reasoning, spec reviews, and stress-testing copy. |
+| **Claude** | Refactors, code review, and thinking through hard tradeoffs. |
+| **Antigravity** | Agent-first IDE experiments and multi-step builds. |
+| **ChatGPT** | Research, naming, debugging rabbit holes, and rubber-ducking. |
+| **Gemini** | Multimodal checks and Google-stack experiments. |
+| **DeepSeek · Qwen · Kimi** | The Chinese model stack I keep in rotation for drafts, evals, and cheap fast iteration. |
+| **Cursor · GitHub Copilot** | In-editor autocomplete for the small stuff. |
+| **Perplexity** | Fast research with sources when I need to trust the answer. |
+| **v0** | Throwaway UI prototypes before I commit to a design. |
 
 ## 🧰 Toolbox
 
@@ -74,7 +85,21 @@ Import shipments from CSV, assign deliveries, track exceptions and cash on deliv
 </p>
 
 <p align="center">
-  <sub>Also in rotation: CSV pipelines · local-first storage · data viz · Vercel deploys · lots of browser testing</sub>
+  <sub>Also in rotation: agentic coding · prompt evals · CSV pipelines · local-first storage · data viz · Vercel deploys</sub>
+</p>
+
+## 📊 The numbers
+
+<p align="center">
+  <img src="assets/card-stats.svg" width="100%" alt="GitHub snapshot: repositories, stars, languages and active days" />
+</p>
+
+<p align="center">
+  <img src="assets/card-langs.svg" width="100%" alt="Most used languages by bytes" />
+</p>
+
+<p align="center">
+  <img src="assets/card-streak.svg" width="100%" alt="Current streak, longest streak, contributions and busiest day" />
 </p>
 
 ## 📈 The year in commits
@@ -101,13 +126,13 @@ Import shipments from CSV, assign deliveries, track exceptions and cash on deliv
 
 | Project | What it does | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Chemistry Studio** | A virtual bench with a lab notebook for saving observations. | JavaScript | [Demo](https://chromatolab-studio.vercel.app/) · [Source](https://github.com/ADII1205/ChromatoLab/tree/main/studio) |
-| **COD Profit Lab** | Compare ad costs, shipping, and returns to find your break-even price. | JavaScript | [Demo](https://cod-profit-lab.vercel.app/) · [Source](https://github.com/ADII1205/RTO-Lab/tree/cod-profit-lab/cod-profit-lab) |
 | **RTO Lab** | Change your COD return rate and watch orders stop making money. | JavaScript | [Demo](https://rto-lab.vercel.app/) · [Source](https://github.com/ADII1205/RTO-Lab) |
 | **PlotCraft** | Compare early floor plans for a plot; export drawings or a room schedule. | JavaScript | [Demo](https://plotcraft-rho.vercel.app/) · [Source](https://github.com/ADII1205/PlotCraft) |
 | **Fort Atlas** | Explore Maharashtra's forts in English or Marathi and compare locations. | JavaScript | [Demo](https://fort-atlas.vercel.app/) · [Source](https://github.com/ADII1205/Fort-Atlas) |
 | **Shorts Lab** | Import a YouTube Studio CSV and compare subscriber conversion by format. | JavaScript | [Demo](https://shorts-lab-theta.vercel.app/) · [Source](https://github.com/ADII1205/Shorts-Lab) |
 | **Resume Forge** | Edit a résumé locally, preview it live, and print it to PDF. | HTML/CSS | [Demo](https://resume-forge-beryl-rho.vercel.app/) · [Source](https://github.com/ADII1205/Resume-Forge-) |
+| **ChromatoLab** | Run interactive lab practicals and measure Rf in a browser simulator. | JavaScript | [Demo](https://chromatolab-pharm.vercel.app/) · [Source](https://github.com/ADII1205/ChromatoLab/tree/main/pharmacology) |
+| **Chemistry Studio** | A virtual bench with a lab notebook for saving observations. | JavaScript | [Demo](https://chromatolab-studio.vercel.app/) · [Source](https://github.com/ADII1205/ChromatoLab/tree/main/studio) |
 | **ChromatoLab Analyzer** | Read concentration–response CSVs and estimate apparent EC50. | Python | [Source](https://github.com/ADII1205/ChromatoLab-Analyzer) |
 | **ParcelLedger** | Reconcile expected vs. received COD remittances from the terminal. | Go | [Source](https://github.com/ADII1205/ParcelLedger) |
 
@@ -144,5 +169,5 @@ Everything is committed back to this repository, so the profile keeps updating e
 </div>
 
 <p align="center">
-  <b>Build small. Ship often. Make it legible.</b>
+  <b>Stay curious. Build small. Ship often.</b>
 </p>
