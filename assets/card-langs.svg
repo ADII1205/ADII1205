@@ -48,33 +48,33 @@
   <g>
     <circle cx="32" cy="35" r="4" fill="#b39aff" class="pulse"/>
     <text x="46" y="39" fill="#8f86ad" font-size="10.5" letter-spacing="2.2" class="mono">MOST USED LANGUAGES</text>
-    <text x="528" y="39" fill="#6c6488" font-size="9.5" letter-spacing="1.1" text-anchor="end" class="mono">17 REPOS · 275 KB</text>
+    <text x="528" y="39" fill="#6c6488" font-size="9.5" letter-spacing="1.1" text-anchor="end" class="mono">17 REPOS · 291 KB</text>
     <rect x="28" y="54" width="504" height="1" fill="url(#line)"/>
     <circle cx="34" cy="92" r="4" fill="#f1e05a"/>
     <text x="48" y="96" fill="#f5f2ff" font-size="14" font-weight="600">JavaScript</text>
-    <text x="528" y="96" fill="#8f86ad" font-size="11.5" text-anchor="end" class="mono">69.2%</text>
+    <text x="528" y="96" fill="#8f86ad" font-size="11.5" text-anchor="end" class="mono">65.4%</text>
     <rect x="30" y="104" width="504" height="5" rx="2.5" fill="#241f3d"/>
-    <rect x="30" y="104" width="348.6" height="5" rx="2.5" fill="#f1e05a" class="bar" style="animation-delay:0.15s"/>
+    <rect x="30" y="104" width="329.4" height="5" rx="2.5" fill="#f1e05a" class="bar" style="animation-delay:0.15s"/>
     <circle cx="34" cy="126" r="4" fill="#e34f26"/>
     <text x="48" y="130" fill="#f5f2ff" font-size="14" font-weight="600">HTML</text>
-    <text x="528" y="130" fill="#8f86ad" font-size="11.5" text-anchor="end" class="mono">20.8%</text>
+    <text x="528" y="130" fill="#8f86ad" font-size="11.5" text-anchor="end" class="mono">19.7%</text>
     <rect x="30" y="138" width="504" height="5" rx="2.5" fill="#241f3d"/>
-    <rect x="30" y="138" width="104.9" height="5" rx="2.5" fill="#e34f26" class="bar" style="animation-delay:0.27s"/>
+    <rect x="30" y="138" width="99.2" height="5" rx="2.5" fill="#e34f26" class="bar" style="animation-delay:0.27s"/>
     <circle cx="34" cy="160" r="4" fill="#6aa9e0"/>
     <text x="48" y="164" fill="#f5f2ff" font-size="14" font-weight="600">Python</text>
-    <text x="528" y="164" fill="#8f86ad" font-size="11.5" text-anchor="end" class="mono">5.4%</text>
+    <text x="528" y="164" fill="#8f86ad" font-size="11.5" text-anchor="end" class="mono">10.6%</text>
     <rect x="30" y="172" width="504" height="5" rx="2.5" fill="#241f3d"/>
-    <rect x="30" y="172" width="27.1" height="5" rx="2.5" fill="#6aa9e0" class="bar" style="animation-delay:0.39s"/>
+    <rect x="30" y="172" width="53.3" height="5" rx="2.5" fill="#6aa9e0" class="bar" style="animation-delay:0.39s"/>
     <circle cx="34" cy="194" r="4" fill="#00add8"/>
     <text x="48" y="198" fill="#f5f2ff" font-size="14" font-weight="600">Go</text>
-    <text x="528" y="198" fill="#8f86ad" font-size="11.5" text-anchor="end" class="mono">2.4%</text>
+    <text x="528" y="198" fill="#8f86ad" font-size="11.5" text-anchor="end" class="mono">2.3%</text>
     <rect x="30" y="206" width="504" height="5" rx="2.5" fill="#241f3d"/>
-    <rect x="30" y="206" width="12.2" height="5" rx="2.5" fill="#00add8" class="bar" style="animation-delay:0.51s"/>
+    <rect x="30" y="206" width="11.6" height="5" rx="2.5" fill="#00add8" class="bar" style="animation-delay:0.51s"/>
     <circle cx="34" cy="228" r="4" fill="#a06bd6"/>
     <text x="48" y="232" fill="#f5f2ff" font-size="14" font-weight="600">CSS</text>
-    <text x="528" y="232" fill="#8f86ad" font-size="11.5" text-anchor="end" class="mono">2.2%</text>
+    <text x="528" y="232" fill="#8f86ad" font-size="11.5" text-anchor="end" class="mono">2.1%</text>
     <rect x="30" y="240" width="504" height="5" rx="2.5" fill="#241f3d"/>
-    <rect x="30" y="240" width="11.1" height="5" rx="2.5" fill="#a06bd6" class="bar" style="animation-delay:0.63s"/>
+    <rect x="30" y="240" width="10.5" height="5" rx="2.5" fill="#a06bd6" class="bar" style="animation-delay:0.63s"/>
     <rect x="28" y="264" width="504" height="1" fill="#3a3260" opacity=".35"/>
     <text x="30" y="284" fill="#6c6488" font-size="9.5" letter-spacing="1.1" class="mono">BY BYTES ACROSS PUBLIC REPOS</text>
     <text x="530" y="284" fill="#6c6488" font-size="9.5" letter-spacing="1.1" text-anchor="end" class="mono">LIVE</text>
