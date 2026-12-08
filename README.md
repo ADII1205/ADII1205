@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <i>I turn messy workflows and curious ideas into small tools you can actually use.</i>
+  <i>I'm <b>Adhiraj</b> — an explorer who fell into ecommerce and stayed for the puzzles. I build small browser tools, test AI models and agents, and ship whatever survives contact with reality.</i>
 </p>
 
 ## ⚡ Quick scan
