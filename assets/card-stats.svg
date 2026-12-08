@@ -58,8 +58,8 @@
         <text x="301" y="146" fill="#7fe5b5" font-size="11.5" letter-spacing="1.5" class="mono" opacity=".85">TOTAL STARS</text>
         <text x="32" y="210" fill="url(#num)" font-size="50" font-weight="800" letter-spacing="-1" style="font-variant-numeric: tabular-nums">5</text>
         <text x="33" y="234" fill="#b39aff" font-size="11.5" letter-spacing="1.5" class="mono" opacity=".85">LANGUAGES</text>
-        <text x="300" y="210" fill="url(#num)" font-size="50" font-weight="800" letter-spacing="-1" style="font-variant-numeric: tabular-nums">268</text>
-        <text x="301" y="234" fill="#7fe5b5" font-size="11.5" letter-spacing="1.5" class="mono" opacity=".85">ACTIVE DAYS · 12 MO</text>
+        <text x="300" y="210" fill="url(#num)" font-size="50" font-weight="800" letter-spacing="-1" style="font-variant-numeric: tabular-nums">627</text>
+        <text x="301" y="234" fill="#7fe5b5" font-size="11.5" letter-spacing="1.5" class="mono" opacity=".85">ACTIVE DAYS · SINCE 2022</text>
     <rect x="28" y="264" width="504" height="1" fill="#3a3260" opacity=".35"/>
     <text x="30" y="284" fill="#6c6488" font-size="9.5" letter-spacing="1.1" class="mono">github.com/ADII1205</text>
     <text x="530" y="284" fill="#6c6488" font-size="9.5" letter-spacing="1.1" text-anchor="end" class="mono">AUTO-GENERATED</text>
