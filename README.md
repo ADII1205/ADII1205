@@ -139,7 +139,7 @@ Compare ad costs, shipping and return rates to find the price where an order act
 ## 🤝 Let's talk
 
 <p align="center">
-  <a href="mailto:adhirajbhintade@gmail.com">
+  <a href="mailto:adhirajsocialig@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-say%20hi-7fe5b5?style=for-the-badge&logo=gmail&logoColor=111111" alt="Email me" />
   </a>
   <a href="https://github.com/ADII1205?tab=repositories">
