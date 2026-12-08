@@ -181,7 +181,7 @@
 
       <text x="714" y="278" class="ln" style="animation-delay:.90s"><tspan fill="#7fe5b5">$</tspan><tspan fill="#f5f2ff"> cat now.txt</tspan></text>
       <text x="714" y="303" fill="#f5f2ff" class="ln" style="animation-delay:1.05s">ecommerce tools &#183; ai experiments</text>
-      <rect x="1052" y="289" width="9" height="17" rx="1" fill="#7fe5b5" class="caret"/>
+      <rect x="1072" y="289" width="9" height="17" rx="1" fill="#7fe5b5" class="caret"/>
     </g>
   </g>
 
