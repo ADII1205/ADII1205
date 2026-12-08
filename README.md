@@ -27,36 +27,36 @@
 - 🗺️ **Visual thinker** — maps, floor plans, dashboards and data you can read at a glance.
 - 🌱 **Learning in public** — one repo and one experiment at a time.
 
-## 🚀 Start here
+## 🚀 Featured projects
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### 🚚 RouteDesk Ops
-**Courier dispatch without the spreadsheet chaos.**
-
-Import shipments from CSV, assign deliveries, track exceptions and cash on delivery, and see the economics of a shift. Try the sample workspace without an account.
-
-<sub>`JavaScript` · `operations` · `COD`</sub>
-
-[**Try RouteDesk →**](https://routedesk-ops.vercel.app/) · [Original simulator](https://routedesk-lac.vercel.app/) · [Source](https://github.com/ADII1205/RouteDesk/tree/routedesk-ops)
-
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/ADII1205/RouteDesk/tree/routedesk-ops"><img src="assets/project-routedesk.svg" width="100%" alt="RouteDesk Ops — project card" /></a><br/>
+<a href="https://routedesk-ops.vercel.app/"><b>Live demo</b></a> · <a href="https://github.com/ADII1205/RouteDesk/tree/routedesk-ops">Source</a>
 </td>
-<td width="50%" valign="top">
-
-### 💸 COD Profit Lab
-**Know your break-even before the ads run.**
-
-Compare ad costs, shipping and return rates to find the price where an order actually makes money — then stress-test it across return scenarios.
-
-<sub>`JavaScript` · `ecommerce` · `unit economics`</sub>
-
-[**Try COD Profit Lab →**](https://cod-profit-lab.vercel.app/) · [RTO Lab](https://rto-lab.vercel.app/) · [Source](https://github.com/ADII1205/RTO-Lab/tree/cod-profit-lab/cod-profit-lab)
-
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/ADII1205/RTO-Lab/tree/cod-profit-lab/cod-profit-lab"><img src="assets/project-profit.svg" width="100%" alt="COD Profit Lab — project card" /></a><br/>
+<a href="https://cod-profit-lab.vercel.app/"><b>Live demo</b></a> · <a href="https://github.com/ADII1205/RTO-Lab/tree/cod-profit-lab/cod-profit-lab">Source</a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/ADII1205/PlotCraft"><img src="assets/project-plotcraft.svg" width="100%" alt="PlotCraft — project card" /></a><br/>
+<a href="https://plotcraft-rho.vercel.app/"><b>Live demo</b></a> · <a href="https://github.com/ADII1205/PlotCraft">Source</a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/ADII1205/ParcelLedger"><img src="assets/project-parcel.svg" width="100%" alt="ParcelLedger — project card" /></a><br/>
+<a href="https://github.com/ADII1205/ParcelLedger">Source</a>
 </td>
 </tr>
 </table>
+
+## 🌌 Repository galaxy
+
+<p align="center">
+  <a href="https://github.com/ADII1205?tab=repositories"><img src="assets/repo-galaxy.svg" width="100%" alt="Animated constellation of eight selected public repositories" /></a>
+</p>
 
 ## 🤖 The AI stack
 
@@ -87,6 +87,14 @@ Compare ad costs, shipping and return rates to find the price where an order act
 <p align="center">
   <sub>Also in rotation: agentic coding · prompt evals · CSV pipelines · local-first storage · data viz · Vercel deploys</sub>
 </p>
+
+## 📡 Technology radar
+
+<p align="center">
+  <img src="assets/tech-radar.svg" width="100%" alt="Animated radar of languages and tools being explored; not proficiency ratings" />
+</p>
+
+<sub>Languages and tools from projects and learning experiments, including AI-assisted work.</sub>
 
 ## 📊 The numbers
 
@@ -155,7 +163,7 @@ Compare ad costs, shipping and return rates to find the price where an order act
 - `scripts/generate_stats.py` pulls repos, stars, languages and the contribution calendar from the GitHub API, then renders the three SVG cards.
 - `.github/workflows/stats.yml` refreshes those cards every day.
 - `.github/workflows/profile-3d.yml` rebuilds the 3D contribution city.
-- The hero and divider are hand-written animated SVGs in `assets/`.
+- The hero, divider, repository galaxy, technology radar and featured project cards are self-hosted animated SVGs in `assets/`.
 
 Everything is committed back to this repository, so the profile keeps updating even when the usual card services are rate-limited.
 
