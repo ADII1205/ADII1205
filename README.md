@@ -122,6 +122,20 @@ Compare ad costs, shipping and return rates to find the price where an order act
   </picture>
 </p>
 
+## 🎮 Commit Invaders
+
+<p align="center">
+  <a href="https://adii-commit-invaders.vercel.app/">
+    <img src="assets/commit-invaders.svg" width="100%" alt="Animated pixel jet shooting contribution squares — click to play Commit Invaders" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://adii-commit-invaders.vercel.app/"><b>▶ Play Commit Invaders</b></a> · <a href="games/commit-invaders/index.html">Source code</a>
+</p>
+
+<sub>Arcade mode · arrow keys / A-D to move · space to fire · touch controls · simulated contribution tiles.</sub>
+
 ## 🗂️ More things I've shipped
 
 | Project | What it does | Stack | Links |
