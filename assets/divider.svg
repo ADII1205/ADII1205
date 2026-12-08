@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="30" viewBox="0 0 1200 30" role="img" aria-label="Decorative animated divider">
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7f5af0" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#7f5af0" stop-opacity="0.8"/>
+      <stop offset="0.5" stop-color="#b39aff"/>
+      <stop offset="0.75" stop-color="#7fe5b5" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#7fe5b5" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="14" width="1200" height="1.5" fill="url(#line)"/>
+
+  <g fill="#7fe5b5">
+    <circle r="2.6" opacity="0.9">
+      <animateMotion dur="7s" repeatCount="indefinite" path="M40,15 H1160"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2" opacity="0.6" filter="url(#glow)">
+      <animateMotion dur="7s" begin="1.2s" repeatCount="indefinite" path="M40,15 H1160"/>
+      <animate attributeName="opacity" values="0;.8;.8;0" dur="7s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2" opacity="0.6" filter="url(#glow)">
+      <animateMotion dur="7s" begin="3.4s" repeatCount="indefinite" path="M40,15 H1160"/>
+      <animate attributeName="opacity" values="0;.8;.8;0" dur="7s" begin="3.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
