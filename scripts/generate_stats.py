@@ -39,6 +39,7 @@ GRID = "#b39aff"
 
 LANG_COLORS = {
     "JavaScript": "#f1e05a",
+    "SQL": "#e38c00",
     "TypeScript": "#3178c6",
     "Python": "#6aa9e0",
     "HTML": "#e34f26",
@@ -132,6 +133,31 @@ def fetch_all() -> dict:
         except urllib.error.HTTPError as exc:
             print(f"  skip languages for {repo['full_name']}: {exc}", file=sys.stderr)
             continue
+        # The small Parcel Lab examples may not yet be indexed by Linguist.
+        # Supplement its language API with actual source-file byte sizes
+        # from the public default-branch tree, without double-counting.
+        if repo["full_name"].lower() == f"{LOGIN}/Adi1205".lower():
+            extensions = {
+                ".rs": "Rust", ".cpp": "C++", ".java": "Java",
+                ".kt": "Kotlin", ".ts": "TypeScript", ".sql": "SQL",
+                ".sh": "Shell",
+            }
+            try:
+                tree = api(f"/repos/{repo['full_name']}/git/trees/{repo['default_branch']}?recursive=1")
+                if tree.get("truncated"):
+                    raise RuntimeError("Parcel Lab tree was truncated")
+                source_bytes: dict[str, int] = {}
+                for entry in tree["tree"]:
+                    if entry.get("type") != "blob" or not entry["path"].startswith("parcel-lab/"):
+                        continue
+                    language = extensions.get(os.path.splitext(entry["path"])[1])
+                    if language:
+                        source_bytes[language] = source_bytes.get(language, 0) + int(entry.get("size", 0))
+                for name, size in source_bytes.items():
+                    data[name] = max(int(data.get(name, 0)), size)
+                print(f"  Parcel Lab source languages: {source_bytes}", file=sys.stderr)
+            except (urllib.error.HTTPError, RuntimeError) as exc:
+                print(f"  Parcel Lab source scan unavailable: {exc}", file=sys.stderr)
         for name, size in data.items():
             languages[name] = languages.get(name, 0) + int(size)
 
@@ -289,7 +315,7 @@ def stats_card(data: dict) -> str:
     metrics = [
         ("PUBLIC REPOS", str(u.get("public_repos", 0)), VIOLET),
         ("TOTAL STARS", fmt(data["stars"]), MINT),
-        ("LANGUAGES", str(data.get("language_count", 0)), VIOLET),
+        ("SOURCE LANGUAGES", str(data.get("language_count", 0)), VIOLET),
         ("ACTIVE DAYS · SINCE 2022", str(data["active_days"]), MINT),
     ]
 
@@ -354,12 +380,12 @@ def langs_card(data: dict) -> str:
     body = f"""  <ellipse cx="80" cy="{height}" rx="150" ry="90" fill="{MINT}" opacity=".10" filter="url(#soft)" class="float"/>
   <g>
     <circle cx="32" cy="35" r="4" fill="{VIOLET}" class="pulse"/>
-    <text x="46" y="39" fill="{MUTED}" font-size="10.5" letter-spacing="2.2" class="mono">MOST USED LANGUAGES</text>
+    <text x="46" y="39" fill="{MUTED}" font-size="10.5" letter-spacing="2.2" class="mono">SOURCE LANGUAGES BY BYTES</text>
     <text x="528" y="39" fill="{FAINT}" font-size="9.5" letter-spacing="1.1" text-anchor="end" class="mono">{len(data['repos'])} REPOS · {size_label}</text>
     <rect x="28" y="54" width="504" height="1" fill="url(#line)"/>
 {chr(10).join(rows)}
     <rect x="28" y="{height - 36}" width="504" height="1" fill="{BORDER}" opacity=".35"/>
-    <text x="30" y="{height - 16}" fill="{FAINT}" font-size="9.5" letter-spacing="1.1" class="mono">BY BYTES ACROSS PUBLIC REPOS</text>
+    <text x="30" y="{height - 16}" fill="{FAINT}" font-size="9.5" letter-spacing="1.1" class="mono">API + PARCEL LAB SOURCE BYTES</text>
     <text x="530" y="{height - 16}" fill="{FAINT}" font-size="9.5" letter-spacing="1.1" text-anchor="end" class="mono">LIVE</text>
     <rect x="28" y="{height - 8}" width="504" height="2" rx="1" fill="url(#sweepGrad)" opacity=".5"/>
   </g>"""
