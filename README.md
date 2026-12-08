@@ -112,16 +112,6 @@ Compare ad costs, shipping and return rates to find the price where an order act
   <sub>Every green square becomes a building. Regenerated daily by GitHub Actions.</sub>
 </p>
 
-## 🐍 Commit snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ADII1205/ADII1205/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ADII1205/ADII1205/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/ADII1205/ADII1205/output/github-contribution-grid-snake-dark.svg" width="100%" alt="An animated snake eating my contribution graph" />
-  </picture>
-</p>
-
 ## 🚀 Contribution arcade
 
 <p align="center">
@@ -165,7 +155,6 @@ Compare ad costs, shipping and return rates to find the price where an order act
 - `scripts/generate_stats.py` pulls repos, stars, languages and the contribution calendar from the GitHub API, then renders the three SVG cards.
 - `.github/workflows/stats.yml` refreshes those cards every day.
 - `.github/workflows/profile-3d.yml` rebuilds the 3D contribution city.
-- `.github/workflows/snake.yml` regenerates the contribution snake every 12 hours.
 - The hero and divider are hand-written animated SVGs in `assets/`.
 
 Everything is committed back to this repository, so the profile keeps updating even when the usual card services are rate-limited.
