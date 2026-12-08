@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://github.com/ADII1205?tab=repositories">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=7FE5B5&center=true&vCenter=true&width=780&lines=Ecommerce+explorer.+Tech+tinkerer.+Endlessly+curious.;Building+tools+for+COD%2C+dispatch+and+visual+planning.;Testing+every+AI+tool+that+ships.;Turning+messy+workflows+into+small+browser+tools.;Stay+curious.+Build+small.+Ship+often." alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=7FE5B5&center=true&vCenter=true&width=780&lines=Tech+enthusiast.+AI+explorer.+Endlessly+curious.;Building+tools+for+COD%2C+dispatch+and+visual+planning.;Testing+every+AI+tool+that+ships.;Turning+messy+workflows+into+small+browser+tools.;Stay+curious.+Build+small.+Ship+often." alt="Typing intro" />
   </a>
 </div>
 
