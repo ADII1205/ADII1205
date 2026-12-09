@@ -145,6 +145,16 @@ Compare ad costs, shipping and return rates to find the price where an order act
   <a href="https://github.com/ADII1205?tab=repositories">
     <img src="https://img.shields.io/badge/GITHUB-ADII1205-b39aff?style=for-the-badge&logo=github&logoColor=111111" alt="My repositories" />
   </a>
+  <a href="https://bsky.app/profile/adhiraj1818.bsky.social">
+    <img src="https://img.shields.io/badge/BLUESKY-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky" />
+  </a>
+  <a href="https://www.reddit.com/user/Adhiraj1818/">
+    <img src="https://img.shields.io/badge/REDDIT-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit" />
+  </a>
+  <a href="https://mastodon.social/@Adhiraj1818" rel="me">
+    <img src="https://img.shields.io/badge/MASTODON-6364FF?style=for-the-badge&logo=mastodon&logoColor=white" alt="Mastodon" />
+  </a>
+  <img src="https://img.shields.io/badge/DISCORD-adhiraj1818-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord username: adhiraj1818" />
 </p>
 
 <details>
