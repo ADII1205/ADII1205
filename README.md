@@ -123,7 +123,7 @@ Compare ad costs, shipping and return rates to find the price where an order act
 </p>
 
 <p align="center">
-  <sub><a href="https://github.com/ADII1205?tab=overview&amp;from=2022-01-01&amp;to=2022-12-31">2022</a> · <a href="https://github.com/ADII1205?tab=overview&amp;from=2023-01-01&amp;to=2023-12-31">2023</a> · <a href="https://github.com/ADII1205?tab=overview&amp;from=2024-01-01&amp;to=2024-12-31">2024</a> · <a href="https://github.com/ADII1205?tab=overview&amp;from=2025-01-01&amp;to=2025-12-31">2025</a> · <a href="https://github.com/ADII1205?tab=overview&amp;from=2026-01-01&amp;to=2026-12-31">2026</a></sub>
+  <img src="assets/card-yearly-commits.svg" width="85%" alt="Annual GitHub commit contributions since 2022" />
 </p>
 
 ## 🗂️ More things I've shipped
