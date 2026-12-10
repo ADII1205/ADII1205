@@ -112,24 +112,6 @@ Compare ad costs, shipping and return rates to find the price where an order act
   <sub>Every green square becomes a building. Regenerated daily by GitHub Actions.</sub>
 </p>
 
-## 🗓️ Contribution history · 2022–present
-
-<p align="center">
-  <sub>Explore my GitHub contribution calendar by year, including anonymized private contributions when enabled.</sub>
-</p>
-
-<p align="center">
-  <a href="https://github.com/ADII1205?tab=overview&amp;from=2022-01-01&amp;to=2022-12-31"><img src="https://img.shields.io/badge/2022-VIEW%20CONTRIBUTIONS-238636?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View 2022 contribution calendar" /></a>
-  <a href="https://github.com/ADII1205?tab=overview&amp;from=2023-01-01&amp;to=2023-12-31"><img src="https://img.shields.io/badge/2023-VIEW%20CONTRIBUTIONS-238636?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View 2023 contribution calendar" /></a>
-  <a href="https://github.com/ADII1205?tab=overview&amp;from=2024-01-01&amp;to=2024-12-31"><img src="https://img.shields.io/badge/2024-VIEW%20CONTRIBUTIONS-238636?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View 2024 contribution calendar" /></a>
-  <a href="https://github.com/ADII1205?tab=overview&amp;from=2025-01-01&amp;to=2025-12-31"><img src="https://img.shields.io/badge/2025-VIEW%20CONTRIBUTIONS-238636?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View 2025 contribution calendar" /></a>
-  <a href="https://github.com/ADII1205?tab=overview&amp;from=2026-01-01&amp;to=2026-12-31"><img src="https://img.shields.io/badge/2026-VIEW%20CONTRIBUTIONS-238636?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View 2026 contribution calendar" /></a>
-</p>
-
-<p align="center">
-  <sub>Select a year to view the original green-square calendar on GitHub.</sub>
-</p>
-
 ## 🚀 Contribution arcade
 
 <p align="center">
@@ -138,6 +120,10 @@ Compare ad costs, shipping and return rates to find the price where an order act
 
 <p align="center">
   <sub>Animated contribution calendar · decorative arcade loop</sub>
+</p>
+
+<p align="center">
+  <sub><a href="https://github.com/ADII1205?tab=overview&amp;from=2022-01-01&amp;to=2022-12-31">2022</a> · <a href="https://github.com/ADII1205?tab=overview&amp;from=2023-01-01&amp;to=2023-12-31">2023</a> · <a href="https://github.com/ADII1205?tab=overview&amp;from=2024-01-01&amp;to=2024-12-31">2024</a> · <a href="https://github.com/ADII1205?tab=overview&amp;from=2025-01-01&amp;to=2025-12-31">2025</a> · <a href="https://github.com/ADII1205?tab=overview&amp;from=2026-01-01&amp;to=2026-12-31">2026</a></sub>
 </p>
 
 ## 🗂️ More things I've shipped
