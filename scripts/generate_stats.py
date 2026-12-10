@@ -205,6 +205,7 @@ def fetch_all() -> dict:
     query($login: String!, $from: DateTime!, $to: DateTime!) {
       user(login: $login) {
         contributionsCollection(from: $from, to: $to) {
+          totalCommitContributions
           contributionCalendar {
             weeks { contributionDays { date contributionCount } }
           }
@@ -216,6 +217,7 @@ def fetch_all() -> dict:
     created = datetime.fromisoformat(user["created_at"].replace("Z", "+00:00"))
     start = max(datetime(2022, 1, 1, tzinfo=timezone.utc), created)
     active_dates = set()
+    yearly_commits: dict[int, int] = {year: 0 for year in range(2022, now.year + 1)}
     for year in range(start.year, now.year + 1):
         from_dt = max(start, datetime(year, 1, 1, tzinfo=timezone.utc))
         to_dt = min(now, datetime(year, 12, 31, 23, 59, 59, tzinfo=timezone.utc))
@@ -225,8 +227,9 @@ def fetch_all() -> dict:
             "login": LOGIN,
             "from": from_dt.isoformat(),
             "to": to_dt.isoformat(),
-        })["user"]["contributionsCollection"]["contributionCalendar"]
-        for week in history["weeks"]:
+        })["user"]["contributionsCollection"]
+        yearly_commits[year] = int(history["totalCommitContributions"])
+        for week in history["contributionCalendar"]["weeks"]:
             for day in week["contributionDays"]:
                 contribution_date = date.fromisoformat(day["date"])
                 if (from_dt.date() <= contribution_date <= to_dt.date()
@@ -251,6 +254,7 @@ def fetch_all() -> dict:
         "current_streak": current,
         "longest_streak": longest,
         "active_days": active_days,
+        "yearly_commits": yearly_commits,
         "best_day": best_day,
     }
 
@@ -435,6 +439,28 @@ def streak_card(data: dict) -> str:
     )
 
 
+def yearly_commits_card(data: dict) -> str:
+    totals = data["yearly_commits"]
+    width, height = max(800, 112 * len(totals)), 100
+    cell = width / len(totals)
+    items = []
+    for index, (year, count) in enumerate(sorted(totals.items())):
+        x = (index + .5) * cell
+        if index:
+            items.append(f'<path d="M{index * cell:g} 20V65" stroke="{BORDER}" opacity=".65"/>')
+        items.append(
+            f'<text x="{x:g}" y="27" text-anchor="middle" font-size="13" fill="{VIOLET}">{year}</text>'
+            f'<text x="{x:g}" y="59" text-anchor="middle" font-size="26" font-weight="700" fill="{MINT}" class="mono">{count:,}</text>'
+        )
+    items.append(
+        f'<text x="{width / 2:g}" y="84" text-anchor="middle" font-size="10" '
+        f'letter-spacing="1.2" fill="{MUTED}" class="mono">COMMITS PER YEAR</text>'
+    )
+    return shell(width, height, "Annual commit contributions",
+                 "GitHub commit contributions visible to the stats API, by year; restricted private activity may be excluded.",
+                 "\n".join(items))
+
+
 def main() -> int:
     if not TOKEN:
         print("warning: GITHUB_TOKEN is empty; GraphQL calls will likely fail", file=sys.stderr)
@@ -452,6 +478,7 @@ def main() -> int:
         "card-stats.svg": stats_card(data),
         "card-langs.svg": langs_card(data),
         "card-streak.svg": streak_card(data),
+        "card-yearly-commits.svg": yearly_commits_card(data),
     }
     for name, svg in cards.items():
         path = os.path.join(OUT_DIR, name)
