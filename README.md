@@ -119,10 +119,6 @@ Compare ad costs, shipping and return rates to find the price where an order act
 </p>
 
 <p align="center">
-  <sub>Animated contribution calendar · decorative arcade loop</sub>
-</p>
-
-<p align="center">
   <img src="assets/card-yearly-contributions.svg" width="85%" alt="Annual contributions: 2022: 150, 2023: 423, 2024: 565, 2025: 589, 2026: 977. User-reported December 2026 snapshot." />
 </p>
 
