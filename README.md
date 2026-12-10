@@ -123,7 +123,7 @@ Compare ad costs, shipping and return rates to find the price where an order act
 </p>
 
 <p align="center">
-  <img src="assets/card-yearly-commits.svg" width="85%" alt="Annual GitHub commit contributions since 2022" />
+  <img src="assets/card-yearly-contributions.svg" width="85%" alt="Annual contributions: 2022: 150, 2023: 423, 2024: 565, 2025: 589, 2026: 977. User-reported December 2026 snapshot." />
 </p>
 
 ## 🗂️ More things I've shipped
