@@ -19,6 +19,17 @@
   <i>I'm <b>Adhiraj</b> — an explorer who fell into ecommerce and stayed for the puzzles. I build small browser tools, test AI models and agents, and ship whatever survives contact with reality.</i>
 </p>
 
+## 🚀 Featured projects
+
+| Project | What it does |
+| :--- | :--- |
+| **[Antara](https://github.com/ADII1205/antara)** | Between-visit health copilot for reviewing synthetic health records and preparing questions for doctors. Beta; does not diagnose or prescribe.<br>[Demo](https://antara-vert.vercel.app/) · [Source](https://github.com/ADII1205/antara) |
+| **[Gitwho](https://github.com/ADII1205/Gitwho)** | Audit your own Git commits for accidental email exposure and improve commit privacy.<br>[Demo](https://gitwho-five.vercel.app) · [Source](https://github.com/ADII1205/Gitwho) |
+| **[skinline](https://github.com/ADII1205/skinline)** | Generate animated GitHub profile READMEs with live stats, themes and templates.<br>[Source](https://github.com/ADII1205/skinline) |
+| **[RouteDesk Ops](https://github.com/ADII1205/RouteDesk/tree/routedesk-ops)** | Import shipments, manage dispatch, track exceptions and reconcile COD.<br>[Demo](https://routedesk-ops.vercel.app/) · [Simulator](https://routedesk-lac.vercel.app/) · [Source](https://github.com/ADII1205/RouteDesk/tree/routedesk-ops) |
+| **[ChromatoLab](https://github.com/ADII1205/ChromatoLab)** | Virtual pharmacy and chemistry practicals, concentration-response experiments and lab notebooks.<br>[Pharmacology](https://chromatolab-pharm.vercel.app/) · [Studio](https://chromatolab-studio.vercel.app/) · [Source](https://github.com/ADII1205/ChromatoLab) |
+| **[COD Profit Lab](https://github.com/ADII1205/RTO-Lab/tree/cod-profit-lab/cod-profit-lab)** | Stress-test ecommerce margins, returns and break-even prices.<br>[Demo](https://cod-profit-lab.vercel.app/) · [Source](https://github.com/ADII1205/RTO-Lab/tree/cod-profit-lab/cod-profit-lab) |
+
 ## ⚡ Quick scan
 
 - 🛒 **Ecommerce explorer** — COD, returns, dispatch, margins and break-even math.
@@ -26,37 +37,6 @@
 - 🧰 **Toolsmith** — browser-first apps that make complicated operations legible.
 - 🗺️ **Visual thinker** — maps, floor plans, dashboards and data you can read at a glance.
 - 🌱 **Learning in public** — one repo and one experiment at a time.
-
-## 🚀 Start here
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🚚 RouteDesk Ops
-**Courier dispatch without the spreadsheet chaos.**
-
-Import shipments from CSV, assign deliveries, track exceptions and cash on delivery, and see the economics of a shift. Try the sample workspace without an account.
-
-<sub>`JavaScript` · `operations` · `COD`</sub>
-
-[**Try RouteDesk →**](https://routedesk-ops.vercel.app/) · [Original simulator](https://routedesk-lac.vercel.app/) · [Source](https://github.com/ADII1205/RouteDesk/tree/routedesk-ops)
-
-</td>
-<td width="50%" valign="top">
-
-### 💸 COD Profit Lab
-**Know your break-even before the ads run.**
-
-Compare ad costs, shipping and return rates to find the price where an order actually makes money — then stress-test it across return scenarios.
-
-<sub>`JavaScript` · `ecommerce` · `unit economics`</sub>
-
-[**Try COD Profit Lab →**](https://cod-profit-lab.vercel.app/) · [RTO Lab](https://rto-lab.vercel.app/) · [Source](https://github.com/ADII1205/RTO-Lab/tree/cod-profit-lab/cod-profit-lab)
-
-</td>
-</tr>
-</table>
 
 ## 🤖 The AI stack
 
@@ -124,17 +104,16 @@ Compare ad costs, shipping and return rates to find the price where an order act
 
 ## 🗂️ More things I've shipped
 
-| Project | What it does | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **RTO Lab** | Change your COD return rate and watch orders stop making money. | JavaScript | [Demo](https://rto-lab.vercel.app/) · [Source](https://github.com/ADII1205/RTO-Lab) |
-| **PlotCraft** | Compare early floor plans for a plot; export drawings or a room schedule. | JavaScript | [Demo](https://plotcraft-rho.vercel.app/) · [Source](https://github.com/ADII1205/PlotCraft) |
-| **Fort Atlas** | Explore Maharashtra's forts in English or Marathi and compare locations. | JavaScript | [Demo](https://fort-atlas.vercel.app/) · [Source](https://github.com/ADII1205/Fort-Atlas) |
-| **Shorts Lab** | Import a YouTube Studio CSV and compare subscriber conversion by format. | JavaScript | [Demo](https://shorts-lab-theta.vercel.app/) · [Source](https://github.com/ADII1205/Shorts-Lab) |
-| **Resume Forge** | Edit a résumé locally, preview it live, and print it to PDF. | HTML/CSS | [Demo](https://resume-forge-beryl-rho.vercel.app/) · [Source](https://github.com/ADII1205/Resume-Forge-) |
-| **ChromatoLab** | Run interactive lab practicals and measure Rf in a browser simulator. | JavaScript | [Demo](https://chromatolab-pharm.vercel.app/) · [Source](https://github.com/ADII1205/ChromatoLab/tree/main/pharmacology) |
-| **Chemistry Studio** | A virtual bench with a lab notebook for saving observations. | JavaScript | [Demo](https://chromatolab-studio.vercel.app/) · [Source](https://github.com/ADII1205/ChromatoLab/tree/main/studio) |
-| **ChromatoLab Analyzer** | Read concentration–response CSVs and estimate apparent EC50. | Python | [Source](https://github.com/ADII1205/ChromatoLab-Analyzer) |
-| **ParcelLedger** | Reconcile expected vs. received COD remittances from the terminal. | Go | [Source](https://github.com/ADII1205/ParcelLedger) |
+| Project | What it does |
+| :--- | :--- |
+| **[RTO Lab](https://github.com/ADII1205/RTO-Lab)**<br><sub>JavaScript</sub> | Simulate COD returns and order profitability.<br>[Demo](https://rto-lab.vercel.app/) |
+| **[PlotCraft](https://github.com/ADII1205/PlotCraft)**<br><sub>JavaScript</sub> | Compare floor plans and export drawings or room schedules.<br>[Demo](https://plotcraft-rho.vercel.app/) |
+| **[Fort Atlas](https://github.com/ADII1205/Fort-Atlas)**<br><sub>JavaScript</sub> | Explore and compare Maharashtra's forts in English or Marathi.<br>[Demo](https://fort-atlas.vercel.app/) |
+| **[Shorts Lab](https://github.com/ADII1205/Shorts-Lab)**<br><sub>JavaScript</sub> | Analyze subscriber conversion from YouTube Studio CSVs.<br>[Demo](https://shorts-lab-theta.vercel.app/) |
+| **[Resume Forge](https://github.com/ADII1205/Resume-Forge-)**<br><sub>HTML/CSS</sub> | Edit, preview and print a résumé locally.<br>[Demo](https://resume-forge-beryl-rho.vercel.app/) |
+| **[Chemistry Studio](https://github.com/ADII1205/ChromatoLab/tree/main/studio)**<br><sub>JavaScript</sub> | Virtual chemistry bench with a lab notebook.<br>[Demo](https://chromatolab-studio.vercel.app/) |
+| **[ChromatoLab Analyzer](https://github.com/ADII1205/ChromatoLab-Analyzer)**<br><sub>Python</sub> | Estimate apparent EC50 from concentration-response CSVs. |
+| **[ParcelLedger](https://github.com/ADII1205/ParcelLedger)**<br><sub>Go</sub> | Reconcile expected and received COD remittances. |
 
 ## 🤝 Let's talk
 
