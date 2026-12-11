@@ -16,6 +16,10 @@
 </p>
 
 <p align="center">
+  <b>Independent creator · AI explorer · Curious human</b>
+</p>
+
+<p align="center">
   <i>I'm <b>Adhiraj</b> — an explorer who fell into ecommerce and stayed for the puzzles. I build small browser tools, test AI models and agents, and ship whatever survives contact with reality.</i>
 </p>
 
