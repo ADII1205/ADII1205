@@ -19,17 +19,6 @@
   <i>I'm <b>Adhiraj</b> — an explorer who fell into ecommerce and stayed for the puzzles. I build small browser tools, test AI models and agents, and ship whatever survives contact with reality.</i>
 </p>
 
-## 🚀 Featured projects
-
-| Project | What it does |
-| :--- | :--- |
-| **[Antara](https://github.com/ADII1205/antara)** | Between-visit health copilot for reviewing synthetic health records and preparing questions for doctors. Beta; does not diagnose or prescribe.<br>[Demo](https://antara-vert.vercel.app/) · [Source](https://github.com/ADII1205/antara) |
-| **[Gitwho](https://github.com/ADII1205/Gitwho)** | Audit your own Git commits for accidental email exposure and improve commit privacy.<br>[Demo](https://gitwho-five.vercel.app) · [Source](https://github.com/ADII1205/Gitwho) |
-| **[skinline](https://github.com/ADII1205/skinline)** | Generate animated GitHub profile READMEs with live stats, themes and templates.<br>[Source](https://github.com/ADII1205/skinline) |
-| **[RouteDesk Ops](https://github.com/ADII1205/RouteDesk/tree/routedesk-ops)** | Import shipments, manage dispatch, track exceptions and reconcile COD.<br>[Demo](https://routedesk-ops.vercel.app/) · [Simulator](https://routedesk-lac.vercel.app/) · [Source](https://github.com/ADII1205/RouteDesk/tree/routedesk-ops) |
-| **[ChromatoLab](https://github.com/ADII1205/ChromatoLab)** | Virtual pharmacy and chemistry practicals, concentration-response experiments and lab notebooks.<br>[Pharmacology](https://chromatolab-pharm.vercel.app/) · [Studio](https://chromatolab-studio.vercel.app/) · [Source](https://github.com/ADII1205/ChromatoLab) |
-| **[COD Profit Lab](https://github.com/ADII1205/RTO-Lab/tree/cod-profit-lab/cod-profit-lab)** | Stress-test ecommerce margins, returns and break-even prices.<br>[Demo](https://cod-profit-lab.vercel.app/) · [Source](https://github.com/ADII1205/RTO-Lab/tree/cod-profit-lab/cod-profit-lab) |
-
 ## ⚡ Quick scan
 
 - 🛒 **Ecommerce explorer** — COD, returns, dispatch, margins and break-even math.
@@ -106,6 +95,12 @@
 
 | Project | What it does |
 | :--- | :--- |
+| **[Antara](https://github.com/ADII1205/antara)** | Between-visit health copilot for reviewing synthetic health records and preparing questions for doctors. Beta; does not diagnose or prescribe.<br>[Demo](https://antara-vert.vercel.app/) · [Source](https://github.com/ADII1205/antara) |
+| **[Gitwho](https://github.com/ADII1205/Gitwho)** | Audit your own Git commits for accidental email exposure and improve commit privacy.<br>[Demo](https://gitwho-five.vercel.app) · [Source](https://github.com/ADII1205/Gitwho) |
+| **[skinline](https://github.com/ADII1205/skinline)** | Generate animated GitHub profile READMEs with live stats, themes and templates.<br>[Source](https://github.com/ADII1205/skinline) |
+| **[RouteDesk Ops](https://github.com/ADII1205/RouteDesk/tree/routedesk-ops)** | Import shipments, manage dispatch, track exceptions and reconcile COD.<br>[Demo](https://routedesk-ops.vercel.app/) · [Simulator](https://routedesk-lac.vercel.app/) · [Source](https://github.com/ADII1205/RouteDesk/tree/routedesk-ops) |
+| **[ChromatoLab](https://github.com/ADII1205/ChromatoLab)** | Virtual pharmacy and chemistry practicals, concentration-response experiments and lab notebooks.<br>[Pharmacology](https://chromatolab-pharm.vercel.app/) · [Studio](https://chromatolab-studio.vercel.app/) · [Source](https://github.com/ADII1205/ChromatoLab) |
+| **[COD Profit Lab](https://github.com/ADII1205/RTO-Lab/tree/cod-profit-lab/cod-profit-lab)** | Stress-test ecommerce margins, returns and break-even prices.<br>[Demo](https://cod-profit-lab.vercel.app/) · [Source](https://github.com/ADII1205/RTO-Lab/tree/cod-profit-lab/cod-profit-lab) |
 | **[RTO Lab](https://github.com/ADII1205/RTO-Lab)**<br><sub>JavaScript</sub> | Simulate COD returns and order profitability.<br>[Demo](https://rto-lab.vercel.app/) |
 | **[PlotCraft](https://github.com/ADII1205/PlotCraft)**<br><sub>JavaScript</sub> | Compare floor plans and export drawings or room schedules.<br>[Demo](https://plotcraft-rho.vercel.app/) |
 | **[Fort Atlas](https://github.com/ADII1205/Fort-Atlas)**<br><sub>JavaScript</sub> | Explore and compare Maharashtra's forts in English or Marathi.<br>[Demo](https://fort-atlas.vercel.app/) |
