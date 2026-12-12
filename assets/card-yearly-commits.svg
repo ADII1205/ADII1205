@@ -52,6 +52,6 @@
 <path d="M480 20V65" stroke="#3a3260" opacity=".65"/>
 <text x="560" y="27" text-anchor="middle" font-size="13" fill="#b39aff">2025</text><text x="560" y="59" text-anchor="middle" font-size="26" font-weight="700" fill="#7fe5b5" class="mono">0</text>
 <path d="M640 20V65" stroke="#3a3260" opacity=".65"/>
-<text x="720" y="27" text-anchor="middle" font-size="13" fill="#b39aff">2026</text><text x="720" y="59" text-anchor="middle" font-size="26" font-weight="700" fill="#7fe5b5" class="mono">538</text>
+<text x="720" y="27" text-anchor="middle" font-size="13" fill="#b39aff">2026</text><text x="720" y="59" text-anchor="middle" font-size="26" font-weight="700" fill="#7fe5b5" class="mono">634</text>
 <text x="400" y="84" text-anchor="middle" font-size="10" letter-spacing="1.2" fill="#8f86ad" class="mono">COMMITS PER YEAR</text>
 </svg>
