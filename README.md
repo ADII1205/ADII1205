@@ -23,6 +23,36 @@
   <i>I'm <b>Adhiraj</b> — an explorer who fell into ecommerce and stayed for the puzzles. I build small browser tools, test AI models and agents, and ship whatever survives contact with reality.</i>
 </p>
 
+<!-- ALEX-FEATURE-START -->
+## 🚀 Featured project — ALEX AI
+
+<div align="center">
+  <a href="https://github.com/ADII1205/ALEX-AI">
+    <img src="assets/featured-alex.svg" width="100%" alt="ALEX — flagship open-source n8n automation framework, 9 templates, 80 nodes and 21 Python-backed tools" />
+  </a>
+</div>
+
+<p align="center">
+  <a href="https://github.com/ADII1205/ALEX-AI"><img src="https://img.shields.io/badge/EXPLORE-SOURCE_CODE-b4f77b?style=for-the-badge&amp;logo=github&amp;logoColor=111111" alt="Explore ALEX source code" /></a>
+  <a href="https://alex-ai-showcase.vercel.app/"><img src="https://img.shields.io/badge/WEBSITE-INTERACTIVE_SHOWCASE-7ce5dc?style=for-the-badge&amp;logo=vercel&amp;logoColor=111111" alt="Visit the ALEX website" /></a>
+  <a href="https://github.com/ADII1205/ALEX-AI/tree/main/workflows"><img src="https://img.shields.io/badge/n8n-GET_WORKFLOWS-ff8a74?style=for-the-badge&amp;logo=n8n&amp;logoColor=111111" alt="Get workflow templates" /></a>
+</p>
+
+**ALEX (Adaptive Logic and Execution System)** is my flagship open-source AI automation project: a modular, local-first framework that explores how n8n can connect language models, application APIs, persistent notes and tasks, and an optional Telegram text/voice gateway.
+
+| Explore the project | What you'll find |
+| :--- | :--- |
+| [Animated execution lab](https://alex-ai-showcase.vercel.app/#execution-lab) | Follow simulated data from trigger to agent, tools and reply. |
+| [Integration atlas](https://alex-ai-showcase.vercel.app/#integration-atlas) | 118 named building blocks across AI, productivity, databases and more. |
+| [Automation studio](https://alex-ai-showcase.vercel.app/#workflow-studio) | Six animated multi-app example designs. |
+| [Importable workflows](https://github.com/ADII1205/ALEX-AI/tree/main/workflows) | Nine actual n8n JSON templates, including Telegram and MCP. |
+
+> Developer preview: 21 Python-backed tools, plus optional MCP. The showcase demonstrates simulations and other n8n possibilities; not all catalog entries are implemented ALEX integrations. Live credentials and execution testing are required.
+
+**[Star ALEX on GitHub](https://github.com/ADII1205/ALEX-AI)** if you find the project useful, or [share a workflow idea](https://alex-ai-showcase.vercel.app/#contact).
+
+<!-- ALEX-FEATURE-END -->
+
 ## ⚡ Quick scan
 
 - 🛒 **Ecommerce explorer** — COD, returns, dispatch, margins and break-even math.
@@ -99,6 +129,7 @@
 
 | Project | What it does |
 | :--- | :--- |
+| **[ALEX AI](https://github.com/ADII1205/ALEX-AI)** | Flagship n8n AI automation framework with interactive workflow explorer, tool atlas and reusable templates.<br>[Showcase](https://alex-ai-showcase.vercel.app/) · [Workflows](https://github.com/ADII1205/ALEX-AI/tree/main/workflows) |
 | **[Antara](https://github.com/ADII1205/antara)** | Between-visit health copilot for reviewing synthetic health records and preparing questions for doctors. Beta; does not diagnose or prescribe.<br>[Demo](https://antara-vert.vercel.app/) |
 | **[Gitwho](https://github.com/ADII1205/Gitwho)** | Audit your own Git commits for accidental email exposure and improve commit privacy.<br>[Demo](https://gitwho-five.vercel.app) |
 | **[skinline](https://github.com/ADII1205/skinline)** | Generate animated GitHub profile READMEs with live stats, themes and templates.<br>[Source](https://github.com/ADII1205/skinline) |
