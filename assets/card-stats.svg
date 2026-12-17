@@ -48,7 +48,7 @@
   <g>
     <circle cx="32" cy="35" r="4" fill="#7fe5b5" class="pulse"/>
     <text x="46" y="39" fill="#8f86ad" font-size="10.5" letter-spacing="2.2" class="mono">GITHUB SNAPSHOT</text>
-    <text x="528" y="39" fill="#6c6488" font-size="9.5" letter-spacing="1.2" text-anchor="end" class="mono">2026-12-16</text>
+    <text x="528" y="39" fill="#6c6488" font-size="9.5" letter-spacing="1.2" text-anchor="end" class="mono">2026-12-17</text>
     <rect x="28" y="54" width="504" height="1" fill="url(#line)"/>
     <rect x="292" y="84" width="1" height="160" fill="#3a3260" opacity=".55"/>
     <rect x="28" y="172" width="504" height="1" fill="#3a3260" opacity=".35"/>
