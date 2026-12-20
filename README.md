@@ -54,8 +54,12 @@
 
 ## 🤖 The AI stack
 
+<p align="center">
+  <img src="assets/ai-stack-rotation.svg" width="70%" alt="Animated rotation of 14 AI tools; full list below" />
+</p>
+
 <details>
-<summary><b>OpenCode · ZCode · GPT Astra · Claude · Antigravity · ChatGPT · Gemini · DeepSeek · Qwen · Kimi · Cursor · GitHub Copilot · Perplexity · v0</b></summary>
+<summary><b>All 14 tools and how I use them</b></summary>
 
 | Tool | How it shows up in my workflow |
 | :--- | :--- |
