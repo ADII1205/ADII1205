@@ -38,15 +38,6 @@
   <a href="https://github.com/ADII1205/ALEX-AI/tree/main/workflows"><img src="https://img.shields.io/badge/n8n-GET_WORKFLOWS-ff8a74?style=for-the-badge&amp;logo=n8n&amp;logoColor=111111" alt="Get workflow templates" /></a>
 </p>
 
-**ALEX (Adaptive Logic and Execution System)** is my flagship open-source AI automation project: a modular, local-first framework that explores how n8n can connect language models, application APIs, persistent notes and tasks, and an optional Telegram text/voice gateway.
-
-| Explore the project | What you'll find |
-| :--- | :--- |
-| [Animated execution lab](https://alex-ai-showcase.vercel.app/#execution-lab) | Follow simulated data from trigger to agent, tools and reply. |
-| [Integration atlas](https://alex-ai-showcase.vercel.app/#integration-atlas) | 118 named building blocks across AI, productivity, databases and more. |
-| [Automation studio](https://alex-ai-showcase.vercel.app/#workflow-studio) | Six animated multi-app example designs. |
-| [Importable workflows](https://github.com/ADII1205/ALEX-AI/tree/main/workflows) | Nine actual n8n JSON templates, including Telegram and MCP. |
-
 > Developer preview: 21 Python-backed tools, plus optional MCP. The showcase demonstrates simulations and other n8n possibilities; not all catalog entries are implemented ALEX integrations. Live credentials and execution testing are required.
 
 **[Star ALEX on GitHub](https://github.com/ADII1205/ALEX-AI)** if you find the project useful, or [share a workflow idea](https://alex-ai-showcase.vercel.app/#contact).
