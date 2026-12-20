@@ -94,11 +94,8 @@
 ## 📊 The numbers
 
 <p align="center">
-  <img src="assets/card-stats.svg" width="100%" alt="GitHub snapshot: repositories, stars, languages and active days" />
-</p>
-
-<p align="center">
-  <img src="assets/card-langs.svg" width="100%" alt="Most used languages by bytes" />
+  <img src="assets/card-stats.svg" width="48%" align="middle" alt="GitHub snapshot: repositories, stars, languages and active days" />
+  <img src="assets/card-langs.svg" width="48%" align="middle" alt="Most used languages by bytes" />
 </p>
 
 <p align="center">
