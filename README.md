@@ -54,9 +54,8 @@
 
 ## 🤖 The AI stack
 
-<p align="center">
-  <sub>Tools I reach for, depending on the shape of the problem.</sub>
-</p>
+<details>
+<summary><b>OpenCode · ZCode · GPT Astra · Claude · Antigravity · ChatGPT · Gemini · DeepSeek · Qwen · Kimi · Cursor · GitHub Copilot · Perplexity · v0</b></summary>
 
 | Tool | How it shows up in my workflow |
 | :--- | :--- |
@@ -71,6 +70,8 @@
 | **Cursor · GitHub Copilot** | In-editor autocomplete for the small stuff. |
 | **Perplexity** | Fast research with sources when I need to trust the answer. |
 | **v0** | Throwaway UI prototypes before I commit to a design. |
+
+</details>
 
 ## 🧰 Toolbox
 
