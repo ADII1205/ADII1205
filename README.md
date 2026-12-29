@@ -144,7 +144,7 @@
 
 <br />
 
-- `scripts/generate_stats.py` pulls repos, stars, languages and the contribution calendar from the GitHub API, then renders the three SVG cards.
+- `scripts/generate_stats.py` pulls repos, stars, languages and the contribution calendar from the GitHub API, then renders four SVG cards: stats, language breakdown, streaks and yearly commits.
 - `.github/workflows/stats.yml` refreshes those cards every day.
 - `.github/workflows/profile-3d.yml` rebuilds the 3D contribution city.
 - The hero and divider are hand-written animated SVGs in `assets/`.
