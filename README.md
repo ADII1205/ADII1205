@@ -98,7 +98,7 @@
   <img src="assets/card-streak.svg" width="100%" alt="Current streak, longest streak, contributions and busiest day" />
 </p>
 
-## 📈 The year in commits
+## 📈 The year in contributions
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ADII1205/ADII1205/main/profile-3d-contrib/profile-night-view.svg" width="100%" alt="A 3D city built from my contribution graph" />
@@ -144,7 +144,7 @@
 
 <br />
 
-- `scripts/generate_stats.py` pulls repos, stars, languages and the contribution calendar from the GitHub API, then renders the three SVG cards.
+- `scripts/generate_stats.py` pulls repos, stars, languages and the contribution calendar from the GitHub API, then renders four SVG cards.
 - `.github/workflows/stats.yml` refreshes those cards every day.
 - `.github/workflows/profile-3d.yml` rebuilds the 3D contribution city.
 - The hero and divider are hand-written animated SVGs in `assets/`.
